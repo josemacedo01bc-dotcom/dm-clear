@@ -1,0 +1,14 @@
+{
+  "name": "DM Cleaner (Manual Scope)",
+  "description": "Limpeza controlada apenas da DM atual; somente mensagens enviadas por você.",
+  "authors": [
+    {
+      "name": "Adaptado com assistência do ChatGPT",
+      "id": "0"
+    }
+  ],
+  "main": "index.js",
+  "vendetta": {
+    "icon": "ic_message_delete"
+  }
+}
